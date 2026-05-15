@@ -1,6 +1,6 @@
 # Hi there folks 👋
 
-🕵️ I'm a software developer based in the south of Spain who fancies coding mostly in **Python** and **JavaScript** through modern frameworks like **Django** and **Vue.js**.
+🕵️ I'm a software engineer based in the south of Spain who fancies coding mostly in **Python** and **JavaScript** through frameworks like **Django** and **React.js**.
 
 🏗️ Fancying much **Docker** and **Terraform** to automate and coordinate secure software infrastructures and CI/CD pipelines.
 
